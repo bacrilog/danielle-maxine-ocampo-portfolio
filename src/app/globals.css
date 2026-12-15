@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #fafaff;
+  --surface: #ffffff;
+  --surface-muted: #f2f2fc;
+  --text: #1e2348;
+  --text-muted: #535a85;
+  --border: #e6e2fa;
+  --accent: #8272f0;
+  --accent-soft: #d4ccff;
+  --accent-blue: #c4b8ff;
+}
+
+.dark {
+  --bg: #111029;
+  --surface: rgba(44, 38, 96, 0.72);
+  --surface-muted: rgba(58, 50, 120, 0.75);
+  --text: #f2efff;
+  --text-muted: #b9b2e3;
+  --border: rgba(196, 182, 255, 0.24);
+  --accent: #d4ccff;
+  --accent-soft: #b2a2ff;
+  --accent-blue: #c4b8ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8f6ff;
+  background-image:
+    radial-gradient(circle 420px at 18% 22%, rgba(182, 168, 255, 0.45), transparent 70%),
+    radial-gradient(circle 480px at 82% 18%, rgba(212, 200, 255, 0.58), transparent 70%),
+    radial-gradient(circle 400px at 65% 85%, rgba(170, 182, 255, 0.38), transparent 70%),
+    linear-gradient(135deg, #f9f7ff 0%, #f5f2ff 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.dark body {
+  background-color: #111029;
+  background-image:
+    radial-gradient(circle 460px at 18% 22%, rgba(168, 150, 255, 0.28), transparent 70%),
+    radial-gradient(circle 500px at 82% 18%, rgba(212, 200, 255, 0.22), transparent 70%),
+    radial-gradient(circle 420px at 65% 85%, rgba(152, 166, 255, 0.2), transparent 70%),
+    linear-gradient(135deg, #100f28 0%, #18163e 52%, #1e1a4a 100%);
+}
+
+::selection {
+  background-color: #ccccff;
+  color: #161622;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(3deg);
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle 3.6s ease-in-out infinite;
+}
+
+.font-serif-display,
+h1,
+h2,
+h3 {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+  font-style: italic;
+  font-weight: 400;
+}
