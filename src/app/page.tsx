@@ -245,17 +245,17 @@ export default function Home() {
           </h2>
 
           <div className="mt-8 grid gap-6 md:grid-cols-2">
-            <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6">
+            <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-7 sm:p-8">
               <span className="font-mono text-xs text-[var(--accent)]">
                 2023 – June 2027 (Expected)
               </span>
-              <h3 className="mt-2 text-lg font-semibold">
+              <h3 className="mt-2 text-xl font-semibold sm:text-2xl">
                 Cebu Institute of Technology – University
               </h3>
-              <p className="mt-1 text-sm text-[var(--text-muted)]">
+              <p className="mt-1.5 text-sm text-[var(--text-muted)] sm:text-base">
                 Bachelor of Science in Information Technology (BSIT) · 4th Year Student
               </p>
-              <p className="mt-4 text-xs leading-relaxed text-[var(--text-muted)]">
+              <p className="mt-4 text-sm leading-relaxed text-[var(--text-muted)]">
                 <strong className="text-[var(--text)]">Relevant Coursework:</strong>{" "}
                 Human-Computer Interaction (HCI), Systems Integration &amp; Architecture,
                 Project Management for IT, Technopreneurship, Platform-Based Development
@@ -263,18 +263,18 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-6">
+            <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-7 sm:p-8">
               <div className="inline-flex items-center gap-2 font-mono text-xs text-[var(--accent)]">
                 <Award className="h-4 w-4" />
                 November 2026
               </div>
-              <h3 className="mt-2 text-lg font-semibold">
+              <h3 className="mt-2 text-xl font-semibold sm:text-2xl">
                 Best Presenter Award — ICDTE 2026
               </h3>
-              <p className="mt-1 text-sm text-[var(--text-muted)]">
+              <p className="mt-1.5 text-sm text-[var(--text-muted)] sm:text-base">
                 International Conference on Digital Technology in Education
               </p>
-              <p className="mt-4 text-xs leading-relaxed text-[var(--text-muted)]">
+              <p className="mt-4 text-sm leading-relaxed text-[var(--text-muted)]">
                 Recognized for presentation delivery, visual clarity, and effective
                 communication of technology concepts.
               </p>
