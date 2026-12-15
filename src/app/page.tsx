@@ -32,7 +32,7 @@ export default function Home() {
 
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-[#ccccff]/40 bg-[var(--bg)]/80 backdrop-blur-md dark:border-[#ccccff]/15">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-6 pt-3">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-6 pt-3">
           <FolderNav activeTab={activeTab} onSelectTab={setActiveTab} />
 
           <div className="flex items-center gap-3 pb-2.5">
@@ -49,7 +49,7 @@ export default function Home() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-5xl px-6">
+      <main className="mx-auto max-w-6xl px-6">
         {/* Hero / About Tab */}
         {activeTab === "about" && (
           <>
