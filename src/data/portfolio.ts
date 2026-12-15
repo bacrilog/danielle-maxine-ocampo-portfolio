@@ -27,20 +27,6 @@ export const PROFILE = {
 
 export const PROJECTS: Project[] = [
   {
-    title: "CampUs",
-    category: "UI/UX Case Study & Prototype",
-    role: "UI/UX Designer",
-    description:
-      "An interactive campus companion prototype designed in Figma, focusing on intuitive navigation, clean visual hierarchy, and streamlined student workflows.",
-    highlights: [
-      "Designed end-to-end user flows and interactive screen transitions",
-      "Crafted a cohesive component system for consistent mobile/web UI",
-    ],
-    tools: ["Figma", "Wireframing", "Prototyping", "Visual Hierarchy"],
-    figmaUrl:
-      "https://www.figma.com/proto/E4sfwpEGtqtkFmciuiOJ2v/CampUs?node-id=250-4761&p=f&t=OQ65qZ5OMsYXLhir-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=250%3A4761&show-proto-sidebar=1",
-  },
-  {
     title: "Elementopia 2.0",
     category: "Academic Capstone Project",
     role: "Project Manager, Designer & Front-End Developer",
@@ -53,6 +39,20 @@ export const PROJECTS: Project[] = [
     tools: ["Design Systems", "HTML5", "CSS3", "JavaScript", "Agile"],
     liveUrl: "https://elementopia-frontend.vercel.app/",
     repoUrl: "https://github.com/igoirshiy/Elementopia-Main",
+  },
+  {
+    title: "CampUs",
+    category: "UI/UX Case Study & Prototype",
+    role: "UI/UX Designer",
+    description:
+      "An interactive campus companion prototype designed in Figma, focusing on intuitive navigation, clean visual hierarchy, and streamlined student workflows.",
+    highlights: [
+      "Designed end-to-end user flows and interactive screen transitions",
+      "Crafted a cohesive component system for consistent mobile/web UI",
+    ],
+    tools: ["Figma", "Wireframing", "Prototyping", "Visual Hierarchy"],
+    figmaUrl:
+      "https://www.figma.com/proto/E4sfwpEGtqtkFmciuiOJ2v/CampUs?node-id=250-4761&p=f&t=OQ65qZ5OMsYXLhir-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=250%3A4761&show-proto-sidebar=1",
   },
   {
     title: "LetterLasso",
