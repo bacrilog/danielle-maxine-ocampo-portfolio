@@ -60,10 +60,11 @@ export default function Home() {
               {PROFILE.availability}
             </div>
 
-            <h1 className="mt-6 font-serif-display text-5xl font-normal italic leading-[1.04] tracking-normal text-[var(--text)] sm:text-6xl lg:text-[5.25rem]">
-              Hi, I&apos;m
-              <br />
-              <span className="text-[#8272f0] dark:text-[#d4ccff]">
+            <h1 className="mt-6 font-serif-display font-normal italic leading-[1.02] tracking-normal text-[var(--text)]">
+              <span className="block text-2xl sm:text-3xl lg:text-4xl">
+                Hi, I&apos;m
+              </span>
+              <span className="mt-1 block text-5xl text-[#8272f0] dark:text-[#d4ccff] sm:text-7xl lg:text-[5.75rem]">
                 Danielle Maxine
                 <br />
                 P. Ocampo
