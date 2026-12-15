@@ -79,7 +79,7 @@ export default function Home() {
             </p>
 
             {/* Editorial stat callouts */}
-            <div className="mt-7 flex flex-wrap gap-8 border-y border-[var(--border)] py-4">
+            <div className="mt-7 grid grid-cols-3 gap-4 border-y border-[var(--border)] py-4">
               <div>
                 <p className="text-2xl font-bold tracking-tight text-[var(--text)]">
                   4th
@@ -378,10 +378,10 @@ export default function Home() {
             <div className="mt-6 flex flex-wrap gap-3 text-sm">
               <a
                 href={`mailto:${PROFILE.email}`}
-                className="inline-flex items-center gap-2 rounded-full bg-[#7478f0] px-5 py-2.5 font-medium text-white transition hover:opacity-90 dark:bg-[#ccccff] dark:text-[#12121e]"
+                className="inline-flex max-w-full items-center gap-2 rounded-full bg-[#8272f0] px-4 py-2.5 text-xs font-medium text-white transition hover:opacity-90 dark:bg-[#d4ccff] dark:text-[#12121e] sm:px-5 sm:text-sm"
               >
-                <Mail className="h-4 w-4" />
-                {PROFILE.email}
+                <Mail className="h-4 w-4 shrink-0" />
+                <span className="truncate">{PROFILE.email}</span>
               </a>
               <a
                 href={PROFILE.linkedin}
