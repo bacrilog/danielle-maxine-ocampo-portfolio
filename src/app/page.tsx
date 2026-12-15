@@ -158,7 +158,7 @@ export default function Home() {
                       <span className="font-mono text-xs text-[var(--accent)]">
                         {project.category}
                       </span>
-                      <h3 className="mt-1 text-xl font-semibold tracking-tight">
+                      <h3 className="mt-1 text-2xl font-semibold tracking-tight">
                         {project.title}
                       </h3>
                     </div>
@@ -200,15 +200,15 @@ export default function Home() {
                     </div>
                   </div>
 
-                  <p className="mt-1.5 text-xs font-medium text-[var(--text-muted)]">
+                  <p className="mt-1.5 text-sm font-medium text-[var(--text-muted)]">
                     {project.role}
                   </p>
 
-                  <p className="mt-3 text-sm leading-relaxed text-[var(--text-muted)]">
+                  <p className="mt-3 text-sm leading-relaxed text-[var(--text-muted)] sm:text-base">
                     {project.description}
                   </p>
 
-                  <ul className="mt-4 space-y-1.5 text-xs text-[var(--text-muted)]">
+                  <ul className="mt-4 space-y-2 text-sm text-[var(--text-muted)]">
                     {project.highlights.map((item) => (
                       <li key={item} className="flex items-start gap-2">
                         <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#ccccff]" />
