@@ -32,7 +32,7 @@ export default function Home() {
 
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-[#ccccff]/40 bg-[var(--bg)]/80 backdrop-blur-md dark:border-[#ccccff]/15">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-6 pt-3">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 pt-3 sm:px-10">
           <FolderNav activeTab={activeTab} onSelectTab={setActiveTab} />
 
           <div className="flex items-center gap-3 pb-2.5">
@@ -49,7 +49,7 @@ export default function Home() {
         </div>
       </header>
 
-      <main className="mx-auto max-w-6xl px-6">
+      <main className="mx-auto max-w-7xl px-6 sm:px-10">
         {/* Hero / About Tab */}
         {activeTab === "about" && (
           <>
@@ -60,7 +60,7 @@ export default function Home() {
               {PROFILE.availability}
             </div>
 
-            <h1 className="mt-6 font-serif-display text-5xl font-normal italic leading-[1.08] tracking-normal text-[var(--text)] sm:text-6xl lg:text-7xl">
+            <h1 className="mt-6 font-serif-display text-5xl font-normal italic leading-[1.04] tracking-normal text-[var(--text)] sm:text-6xl lg:text-[5.25rem]">
               Hi, I&apos;m
               <br />
               <span className="text-[#8272f0] dark:text-[#d4ccff]">
