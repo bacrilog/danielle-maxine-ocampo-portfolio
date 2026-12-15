@@ -20,7 +20,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Danielle Maxine Ocampo — UI/UX Designer & BSIT Student",
+  title: "Danielle Maxine P. Ocampo — UI/UX Designer & BSIT Student",
   description:
     "UI/UX Design & Front-End portfolio of Danielle Maxine P. Ocampo, BSIT student at CIT-U seeking OJT internship opportunities.",
 };
